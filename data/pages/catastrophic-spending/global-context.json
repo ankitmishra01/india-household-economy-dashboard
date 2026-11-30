@@ -1,7 +1,7 @@
 {
   "meta": {
     "note": "International comparison using World Bank, IMF, ADB, and WHO data. Most recent available year shown.",
-    "dataUpdatedAt": "2026-11-23T19:57:41.586Z"
+    "dataUpdatedAt": "2026-11-30T20:54:18.047Z"
   },
   "charts": [
     {
@@ -164,27 +164,45 @@
       "source": "WHO Global Health Observatory",
       "countries": [
         {
+          "code": "JPN",
+          "name": "Japan",
+          "value": 86,
+          "year": 2023
+        },
+        {
           "code": "CHN",
           "name": "China",
           "value": 85,
           "year": 2023
         },
         {
-          "code": "PAK",
-          "name": "Pakistan",
-          "value": 56,
+          "code": "VNM",
+          "name": "Vietnam",
+          "value": 71,
+          "year": 2023
+        },
+        {
+          "code": "KOR",
+          "name": "Korea",
+          "value": 88,
+          "year": 2023
+        },
+        {
+          "code": "IND",
+          "name": "India",
+          "value": 69,
+          "year": 2023
+        },
+        {
+          "code": "IDN",
+          "name": "Indonesia",
+          "value": 67,
           "year": 2023
         },
         {
           "code": "USA",
           "name": "United States",
           "value": 88,
-          "year": 2023
-        },
-        {
-          "code": "JPN",
-          "name": "Japan",
-          "value": 86,
           "year": 2023
         },
         {
@@ -200,27 +218,9 @@
           "year": 2023
         },
         {
-          "code": "IND",
-          "name": "India",
-          "value": 69,
-          "year": 2023
-        },
-        {
-          "code": "VNM",
-          "name": "Vietnam",
-          "value": 71,
-          "year": 2023
-        },
-        {
-          "code": "IDN",
-          "name": "Indonesia",
-          "value": 67,
-          "year": 2023
-        },
-        {
-          "code": "KOR",
-          "name": "Korea",
-          "value": 88,
+          "code": "PAK",
+          "name": "Pakistan",
+          "value": 56,
           "year": 2023
         },
         {
