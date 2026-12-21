@@ -1,7 +1,7 @@
 {
   "meta": {
     "note": "International comparison using World Bank, IMF, ADB, and WHO data. Most recent available year shown.",
-    "dataUpdatedAt": "2026-12-15T04:37:40.181Z"
+    "dataUpdatedAt": "2026-12-21T17:45:10.610Z"
   },
   "charts": [
     {
@@ -54,7 +54,7 @@
         {
           "code": "OED",
           "name": "OECD Average",
-          "value": 12.7481642567741,
+          "value": 12.7472984665976,
           "year": 2023
         },
         {
@@ -164,15 +164,9 @@
       "source": "WHO Global Health Observatory",
       "countries": [
         {
-          "code": "THA",
-          "name": "Thailand",
-          "value": 82,
-          "year": 2023
-        },
-        {
-          "code": "BGD",
-          "name": "Bangladesh",
-          "value": 54,
+          "code": "IND",
+          "name": "India",
+          "value": 69,
           "year": 2023
         },
         {
@@ -182,9 +176,9 @@
           "year": 2023
         },
         {
-          "code": "IDN",
-          "name": "Indonesia",
-          "value": 67,
+          "code": "BGD",
+          "name": "Bangladesh",
+          "value": 54,
           "year": 2023
         },
         {
@@ -197,6 +191,18 @@
           "code": "USA",
           "name": "United States",
           "value": 88,
+          "year": 2023
+        },
+        {
+          "code": "PAK",
+          "name": "Pakistan",
+          "value": 56,
+          "year": 2023
+        },
+        {
+          "code": "IDN",
+          "name": "Indonesia",
+          "value": 67,
           "year": 2023
         },
         {
@@ -218,15 +224,9 @@
           "year": 2023
         },
         {
-          "code": "PAK",
-          "name": "Pakistan",
-          "value": 56,
-          "year": 2023
-        },
-        {
-          "code": "IND",
-          "name": "India",
-          "value": 69,
+          "code": "THA",
+          "name": "Thailand",
+          "value": 82,
           "year": 2023
         }
       ],

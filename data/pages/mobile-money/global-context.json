@@ -1,7 +1,7 @@
 {
   "meta": {
     "note": "International comparison using World Bank, IMF, ADB, and WHO data. Most recent available year shown.",
-    "dataUpdatedAt": "2026-12-15T04:37:40.181Z"
+    "dataUpdatedAt": "2026-12-21T17:45:10.610Z"
   },
   "charts": [
     {
@@ -54,8 +54,8 @@
         {
           "code": "OED",
           "name": "OECD Average",
-          "value": 97.19,
-          "year": 2021
+          "value": 90.2797187967036,
+          "year": 2024
         },
         {
           "code": "PAK",

@@ -1,7 +1,7 @@
 {
   "meta": {
     "note": "International comparison using World Bank, IMF, ADB, and WHO data. Most recent available year shown.",
-    "dataUpdatedAt": "2026-12-15T04:37:40.181Z"
+    "dataUpdatedAt": "2026-12-21T17:45:10.610Z"
   },
   "charts": [
     {
@@ -18,7 +18,7 @@
         {
           "code": "CHN",
           "name": "China",
-          "value": 29333.3311051433,
+          "value": 29333.3311051253,
           "year": 2025
         },
         {
@@ -30,43 +30,43 @@
         {
           "code": "IND",
           "name": "India",
-          "value": 11747.9160436011,
+          "value": 11825.2492582842,
           "year": 2025
         },
         {
           "code": "JPN",
           "name": "Japan",
-          "value": 55421.8797530311,
+          "value": 55421.8797530313,
           "year": 2025
         },
         {
           "code": "KOR",
           "name": "Korea",
-          "value": 63124.9152183625,
+          "value": 63440.9068578435,
           "year": 2025
         },
         {
           "code": "LKA",
           "name": "Sri Lanka",
-          "value": 17065.0298635432,
+          "value": 17065.029863532,
           "year": 2025
         },
         {
           "code": "OED",
           "name": "OECD Average",
-          "value": 64192.5290195702,
+          "value": 64265.2855053589,
           "year": 2025
         },
         {
           "code": "PAK",
           "name": "Pakistan",
-          "value": 6573.41613369925,
+          "value": 6577.42788125692,
           "year": 2025
         },
         {
           "code": "THA",
           "name": "Thailand",
-          "value": 26250.0723587304,
+          "value": 26249.767176627,
           "year": 2025
         },
         {
@@ -85,8 +85,8 @@
       "indiaStats": {
         "rank": 10,
         "total": 12,
-        "peerMedian": 22169.28,
-        "gap": -10421.37,
+        "peerMedian": 22169.13,
+        "gap": -10343.88,
         "verdict": "below"
       }
     },

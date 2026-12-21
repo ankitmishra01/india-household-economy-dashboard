@@ -1,7 +1,7 @@
 {
   "meta": {
     "note": "International comparison using World Bank, IMF, ADB, and WHO data. Most recent available year shown.",
-    "dataUpdatedAt": "2026-12-15T04:37:40.181Z"
+    "dataUpdatedAt": "2026-12-21T17:45:10.610Z"
   },
   "charts": [
     {
@@ -54,8 +54,8 @@
         {
           "code": "OED",
           "name": "OECD Average",
-          "value": 97.19,
-          "year": 2021
+          "value": 90.2797187967036,
+          "year": 2024
         },
         {
           "code": "PAK",
@@ -104,14 +104,14 @@
         {
           "code": "CHN",
           "name": "China",
-          "value": 91.6,
+          "value": 91.8,
           "year": 2025
         },
         {
           "code": "IDN",
           "name": "Indonesia",
-          "value": 72.78075544,
-          "year": 2024
+          "value": 77.63236222,
+          "year": 2025
         },
         {
           "code": "IND",
@@ -128,26 +128,32 @@
         {
           "code": "KOR",
           "name": "Korea",
-          "value": 97.89563777,
-          "year": 2024
+          "value": 96.09182149,
+          "year": 2025
         },
         {
           "code": "LKA",
           "name": "Sri Lanka",
-          "value": 54.59,
+          "value": 49.9,
           "year": 2024
+        },
+        {
+          "code": "OED",
+          "name": "OECD Average",
+          "value": 90.7,
+          "year": 2025
         },
         {
           "code": "PAK",
           "name": "Pakistan",
-          "value": 57.253,
+          "value": 57.25275059,
           "year": 2024
         },
         {
           "code": "THA",
           "name": "Thailand",
-          "value": 90.86718789,
-          "year": 2024
+          "value": 92.2589385,
+          "year": 2025
         },
         {
           "code": "USA",
@@ -158,15 +164,15 @@
         {
           "code": "VNM",
           "name": "Vietnam",
-          "value": 84.15,
-          "year": 2024
+          "value": 87.12,
+          "year": 2025
         }
       ],
       "indiaStats": {
-        "rank": 8,
-        "total": 11,
-        "peerMedian": 84.85,
-        "gap": -14.85,
+        "rank": 9,
+        "total": 12,
+        "peerMedian": 86.33,
+        "gap": -16.33,
         "verdict": "below"
       }
     }

@@ -1,7 +1,7 @@
 {
   "meta": {
     "note": "International comparison using World Bank, IMF, ADB, and WHO data. Most recent available year shown.",
-    "dataUpdatedAt": "2026-12-15T04:37:40.181Z"
+    "dataUpdatedAt": "2026-12-21T17:45:10.610Z"
   },
   "charts": [
     {
@@ -54,7 +54,7 @@
         {
           "code": "OED",
           "name": "OECD Average",
-          "value": 99.1631049072945,
+          "value": 99.1632847724641,
           "year": 2024
         },
         {
@@ -140,7 +140,7 @@
         {
           "code": "OED",
           "name": "OECD Average",
-          "value": 98.6633073178484,
+          "value": 98.6637313034855,
           "year": 2024
         },
         {
@@ -300,7 +300,7 @@
         {
           "code": "OED",
           "name": "OECD Average",
-          "value": 81.3158337292265,
+          "value": 81.3067896253454,
           "year": 2025
         },
         {
