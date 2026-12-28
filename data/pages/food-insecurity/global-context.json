@@ -1,7 +1,7 @@
 {
   "meta": {
     "note": "International comparison using World Bank, IMF, ADB, and WHO data. Most recent available year shown.",
-    "dataUpdatedAt": "2026-12-21T17:45:10.610Z"
+    "dataUpdatedAt": "2026-12-28T18:41:34.158Z"
   },
   "charts": [
     {
@@ -90,18 +90,6 @@
       "source": "WHO Global Health Observatory",
       "countries": [
         {
-          "code": "USA",
-          "name": "United States",
-          "value": 16.63,
-          "year": 2023
-        },
-        {
-          "code": "BGD",
-          "name": "Bangladesh",
-          "value": 115.11,
-          "year": 2023
-        },
-        {
           "code": "LKA",
           "name": "Sri Lanka",
           "value": 18.32,
@@ -114,21 +102,27 @@
           "year": 2023
         },
         {
-          "code": "CHN",
-          "name": "China",
-          "value": 16.25,
-          "year": 2023
-        },
-        {
           "code": "VNM",
           "name": "Vietnam",
           "value": 47.61,
           "year": 2023
         },
         {
+          "code": "USA",
+          "name": "United States",
+          "value": 16.63,
+          "year": 2023
+        },
+        {
           "code": "KOR",
           "name": "Korea",
           "value": 3.79,
+          "year": 2023
+        },
+        {
+          "code": "THA",
+          "name": "Thailand",
+          "value": 34.45,
           "year": 2023
         },
         {
@@ -150,9 +144,15 @@
           "year": 2023
         },
         {
-          "code": "THA",
-          "name": "Thailand",
-          "value": 34.45,
+          "code": "CHN",
+          "name": "China",
+          "value": 16.25,
+          "year": 2023
+        },
+        {
+          "code": "BGD",
+          "name": "Bangladesh",
+          "value": 115.11,
           "year": 2023
         }
       ],

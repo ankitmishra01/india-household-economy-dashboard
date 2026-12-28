@@ -1,7 +1,7 @@
 {
   "meta": {
     "note": "International comparison using World Bank, IMF, ADB, and WHO data. Most recent available year shown.",
-    "dataUpdatedAt": "2026-12-21T17:45:10.610Z"
+    "dataUpdatedAt": "2026-12-28T18:41:34.158Z"
   },
   "charts": [
     {
@@ -170,21 +170,9 @@
           "year": 2023
         },
         {
-          "code": "VNM",
-          "name": "Vietnam",
-          "value": 71,
-          "year": 2023
-        },
-        {
-          "code": "BGD",
-          "name": "Bangladesh",
-          "value": 54,
-          "year": 2023
-        },
-        {
-          "code": "KOR",
-          "name": "Korea",
-          "value": 88,
+          "code": "CHN",
+          "name": "China",
+          "value": 85,
           "year": 2023
         },
         {
@@ -194,9 +182,21 @@
           "year": 2023
         },
         {
+          "code": "THA",
+          "name": "Thailand",
+          "value": 82,
+          "year": 2023
+        },
+        {
           "code": "PAK",
           "name": "Pakistan",
           "value": 56,
+          "year": 2023
+        },
+        {
+          "code": "VNM",
+          "name": "Vietnam",
+          "value": 71,
           "year": 2023
         },
         {
@@ -206,27 +206,27 @@
           "year": 2023
         },
         {
+          "code": "KOR",
+          "name": "Korea",
+          "value": 88,
+          "year": 2023
+        },
+        {
           "code": "JPN",
           "name": "Japan",
           "value": 86,
           "year": 2023
         },
         {
+          "code": "BGD",
+          "name": "Bangladesh",
+          "value": 54,
+          "year": 2023
+        },
+        {
           "code": "LKA",
           "name": "Sri Lanka",
           "value": 72,
-          "year": 2023
-        },
-        {
-          "code": "CHN",
-          "name": "China",
-          "value": 85,
-          "year": 2023
-        },
-        {
-          "code": "THA",
-          "name": "Thailand",
-          "value": 82,
           "year": 2023
         }
       ],
